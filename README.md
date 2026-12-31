@@ -7,7 +7,7 @@ NEXORA is an R Shiny application for exploring datasets and interpreting statist
 **Team** — Hakim, Syirah, Dalili, Awatif and Naim.
 
 ## Install and run
-
+  
 1. Extract the complete project archive. Keep the folders together.
 2. Open `NEXORA V2.Rproj` in RStudio. Use a current R installation and a web browser.
 3. Run the following command once in the RStudio Console to install the packages for all features.
@@ -48,7 +48,7 @@ The dashboard starts empty. In **Upload & Summary**, upload a CSV or XLSX file w
 
 ## Aquaculture example
 
-Upload `data/03_aquaculture_feed_manova.csv`. The original file contains 150 fish, six columns and 50 fish per feed formula. The diets are Standard_Pellet, Algae_Enriched and Probiotic_Blend. Use the original observations for the following example.
+Manually upload `03_aquaculture_feed_manova.csv`. The original file contains 150 fish, six columns and 50 fish per feed formula. The diets are Standard_Pellet, Algae_Enriched and Probiotic_Blend. Use the original observations for the following example.
 
 1. **Hypothesis Testing** — Select the one-sample t-test, choose `omega3_mg_g`, enter a reference mean of 12.0 mg/g and use the two-sided alternative at α = 0.05. This compares the overall mean across all fish with the commercial target.
 2. **Multivariate Inference → One-way MANOVA** — Group by `feed_formula`. Select `body_weight_g`, `fork_length_cm`, `fillet_protein_pct` and `omega3_mg_g`. Set α = 0.05 and click **Run MANOVA**. Review Pillai’s trace, the other three criteria, group means and Holm-adjusted follow-up ANOVAs. Download the CSV.
@@ -76,6 +76,7 @@ Upload `data/03_aquaculture_feed_manova.csv`. The original file contains 150 fis
 | `modules/mv_ui_guard.R` | Shared input validation and conclusions |
 | `www/styles.css` | Interface styling |
 | `tests/checks.R` | Calculation and validation checks |
+| `analysis/dataset_verification_ttest.R` | Independent dataset verification and one-sample t-test analysis |
 
 ## Optional checks
 
